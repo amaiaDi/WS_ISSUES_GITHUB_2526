@@ -1,0 +1,14 @@
+# Configuración general del proyecto
+# Puedes personalizar estos valores según tu entorno y necesidades
+
+github:
+  token: ${GITHUB_TOKEN}
+  repo: ${GITHUB_REPO}
+  api_url: https://api.github.com
+
+excel:
+  path: data/IssuesRepository2526.xlsx
+  sheet: Issues
+
+csv:
+  path: data/IssuesRepository2526.csv

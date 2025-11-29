@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Entorno virtual
+venvIssuesGithub/
+
+# Archivos de entorno
+.env
+.env.*
+
+# Archivos de configuración de usuario
+*.vscode/
+
+# Archivos de Excel temporales
+*.xlsx~
+~$*.xlsx
+
+# Otros
+.DS_Store
+Thumbs.db

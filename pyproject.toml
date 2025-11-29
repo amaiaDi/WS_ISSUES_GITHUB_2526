@@ -1,0 +1,16 @@
+[project]
+name = "issues-github-excel"
+version = "0.1.0"
+description = "Carga issues en GitHub desde Excel o CSV usando la API de GitHub."
+authors = ["Tu Nombre <tu.email@ejemplo.com>"]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "requests",
+    "openpyxl",
+    "python-dotenv",
+    "pyyaml"
+]
+
+[tool.setuptools]
+packages = ["src", "tools", "config"]
